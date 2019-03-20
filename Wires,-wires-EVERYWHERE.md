@@ -21,3 +21,5 @@ As mentioned in the introduction page, I have NEVER soldered ANYTHING before thi
 Results:
 ![](https://i.ibb.co/sKHqZnG/IMG-20190320-172019.jpg)
 ![](https://i.ibb.co/6tQGJ87/IMG-20190320-172015.jpg)
+
+G_UE9AG-d0
