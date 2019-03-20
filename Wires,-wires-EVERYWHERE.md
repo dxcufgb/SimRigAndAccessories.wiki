@@ -9,7 +9,7 @@ Just cut open a USB cable, cut the red wire and attach a switch in between the e
 
 IT WAS NOT SIMPLE!
 
-The wires in the USB cable were so tiny i could not find an actual tool that would remove the isolation and exposing the wire without damagin the wire.
+The wires in the USB cable were so tiny i could not find an actual tool that would remove the isolation and exposing the wire without damaging the wire.
 
 So i opted for a different solution where i bought two small PCBs with attached USB-sockets!
 One with a micro-USB socket and one with a regular USB-A socket.
