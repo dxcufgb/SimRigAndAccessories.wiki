@@ -1,5 +1,5 @@
-**NOTE: all dashboards are developed to be used with Simhub software developed by Wotever
-you can find Simhub over at <http://www.simhubdash.com>!**
+**NOTE: all dashboards are developed to be used with Simhub software developed by Wotever.
+You can find Simhub over at <http://www.simhubdash.com>!**
 
 # 1. Subaru WRX STI S207
 This was my first (complete) attempt at a dashboard.
