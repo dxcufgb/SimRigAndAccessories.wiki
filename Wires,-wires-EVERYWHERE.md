@@ -22,4 +22,4 @@ Results:
 ![](https://i.ibb.co/sKHqZnG/IMG-20190320-172019.jpg)
 ![](https://i.ibb.co/6tQGJ87/IMG-20190320-172015.jpg)
 
-[![Showcasing on-off function using USB memory stick](https://img.youtube.com/vi/G_UE9AG-d0/0.jpg)](https://www.youtube.com/watch?v=G_UE9AG-d0)
+[![Showcasing on-off function using USB memory stick](https://img.youtube.com/vi/-G_UE9AG-d0/0.jpg)](https://www.youtube.com/watch?v=-G_UE9AG-d0)
