@@ -16,7 +16,7 @@ One with a micro-USB socket and one with a regular USB-A socket.
 
 I then proceeded to try and solder theese together using AWG22 wires.
 
-As mentioned in the introduction page, I have NEVER soldered ANYTHING before this I started this project.
+As mentioned in the introduction page, I have NEVER soldered ANYTHING before I started this project.
 
 Results:
 ![](https://i.ibb.co/sKHqZnG/IMG-20190320-172019.jpg)
