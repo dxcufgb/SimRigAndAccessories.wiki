@@ -8,4 +8,4 @@ the dashboard is mainly adjusted to work with Forza Motorsport 7 (FM7) and might
 Since it's based on a street car dashboard there's not really a lot of values being presented except speed, rpm, boost(since I couldn't find current consumption rate for FM7) current and total laps, position and ODO.
 
 Some samples:
-*COMING SOON*
+![Showcasing dashboard](https://www.youtube.com/embed/grHDzKEYY2c)
