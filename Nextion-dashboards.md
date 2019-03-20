@@ -11,4 +11,4 @@ Some samples:
 
 [![Showcasing dashboard](https://img.youtube.com/vi/grHDzKEYY2c/0.jpg)](https://www.youtube.com/watch?v=grHDzKEYY2c)
 
-![Idle screen](https://ibb.co/QPn6FcL)
+![Idle screen](https://i.ibb.co/6Hb4RZz/IMG-20190319-221815.jpg)
